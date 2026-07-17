@@ -109,7 +109,7 @@
 		(aux_axis_origin 100 100)
 		(grid_origin 100 100)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_00000000_000000a5)
+			(layerselection 0x00000000_00000000_55555555_555555a5)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -140,9 +140,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerber/")
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_2x18_P2.54mm_Vertical"
@@ -8269,6 +8269,45 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "93ebe48c-2f88-4531-a8a5-5f344455d694")
+	)
+	(gr_text "VER 1.0"
+		(at 101.3 86.2 0)
+		(layer "F.Cu")
+		(uuid "937833a5-d043-45d5-9506-81844165bd97")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "7:26\n"
+		(at 103.4 89.2 0)
+		(layer "F.Cu")
+		(uuid "c2d1efa1-4f42-4710-b3c0-2a5fa851e046")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "OCM\n"
+		(at 107.6 83.1 0)
+		(layer "B.Cu")
+		(uuid "681a7cb6-10bd-4432-b086-61eef3ba85fb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
 	)
 	(segment
 		(start 125.346 66.386)
