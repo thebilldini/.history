@@ -676,7 +676,7 @@
       {
         "filename": "cortex.kicad_sch",
         "name": "cortex",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
     "used_designators": "J8-10,#PWR8-47,U1-5",
