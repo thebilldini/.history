@@ -8,6 +8,265 @@
 		(date "mar. 31 mars 2015")
 	)
 	(lib_symbols
+		(symbol "Connector:Screw_Terminal_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 2.8702) (xy 0.3302 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 3.048) (xy 0.508 2.2098)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Screw_Terminal_01x09"
 			(pin_names
 				(offset 1.016)
@@ -3558,6 +3817,12 @@
 		(uuid "2ce947f9-c258-454d-ae41-a67142281404")
 	)
 	(junction
+		(at 114.3 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "383e8f2f-5f02-4cbe-a717-5eb200799e8b")
+	)
+	(junction
 		(at 219.71 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3582,6 +3847,12 @@
 		(uuid "57ff93eb-5e3d-42b3-81ab-411a51352e6b")
 	)
 	(junction
+		(at 96.52 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c972e86-d22b-44fa-93c2-92906733b860")
+	)
+	(junction
 		(at 218.44 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3592,6 +3863,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7069c33d-4dbf-4c63-9b4c-5fc8d4f53afd")
+	)
+	(junction
+		(at 114.3 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82f07a99-50e3-4288-93d3-aa5ec7c1adea")
 	)
 	(junction
 		(at 198.12 73.66)
@@ -3610,6 +3887,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc1f613c-66b0-48b9-8733-278343d980bd")
+	)
+	(junction
+		(at 96.52 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6115db2-5245-44b4-8f41-6215823ff2e4")
 	)
 	(junction
 		(at 203.2 58.42)
@@ -3800,6 +4083,16 @@
 			(type default)
 		)
 		(uuid "1b5d0e97-ee74-44a3-8b87-7fd2dfd0b6b6")
+	)
+	(wire
+		(pts
+			(xy 114.3 151.13) (xy 114.3 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c22ac22-ee8b-4c2c-8cef-15c3b8600e1e")
 	)
 	(wire
 		(pts
@@ -5263,6 +5556,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 153.67) (xy 114.3 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6a6b954-a5f3-4a89-8978-1224ac620cf4")
+	)
+	(wire
+		(pts
 			(xy 62.23 41.91) (xy 74.93 41.91)
 		)
 		(stroke
@@ -5583,6 +5886,16 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 151.13) (xy 96.52 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10b00cf-b310-41dc-b8ab-ad850f28a939")
+	)
+	(wire
+		(pts
 			(xy 199.39 71.12) (xy 203.2 71.12)
 		)
 		(stroke
@@ -5680,6 +5993,16 @@
 			(type solid)
 		)
 		(uuid "f9315c78-c56d-49ea-b391-57a0fd98d09c")
+	)
+	(wire
+		(pts
+			(xy 96.52 153.67) (xy 96.52 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9f325aa-070c-448d-8675-7a045072e151")
 	)
 	(wire
 		(pts
@@ -8087,52 +8410,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "6a347867-52f3-415b-8dab-b620e69c6ffd")
+			(uuid "6a347867-52f3-415b-8dab-b620e69c6ffe")
 		)
 		(pin "6"
-			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f78")
+			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f79")
 		)
 		(pin "11"
-			(uuid "da71499a-381d-444e-a6fa-906e74d55ed1")
+			(uuid "da71499a-381d-444e-a6fa-906e74d55ed2")
 		)
 		(pin "12"
-			(uuid "3718e045-c631-490c-93f8-5101b03ae540")
+			(uuid "3718e045-c631-490c-93f8-5101b03ae541")
 		)
 		(pin "10"
-			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e5f")
+			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e60")
 		)
 		(pin "9"
-			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda313")
+			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda314")
 		)
 		(pin "8"
-			(uuid "c2418b7b-0d15-4993-9689-297751dd36a6")
+			(uuid "c2418b7b-0d15-4993-9689-297751dd36a7")
 		)
 		(pin "7"
-			(uuid "d33d690d-367d-4b9c-b892-213ff377700b")
+			(uuid "d33d690d-367d-4b9c-b892-213ff377700c")
 		)
 		(pin "14"
-			(uuid "b52e89aa-e662-44e4-a777-ac6728826538")
+			(uuid "b52e89aa-e662-44e4-a777-ac6728826539")
 		)
 		(pin "13"
-			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e20")
+			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e21")
 		)
 		(pin "4"
-			(uuid "8f789c03-ca08-41e2-bc3c-11695fc46748")
+			(uuid "8f789c03-ca08-41e2-bc3c-11695fc46749")
 		)
 		(pin "3"
-			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b84")
+			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b85")
 		)
 		(pin "16"
-			(uuid "799b08cc-d1be-4f07-becb-818ac8255622")
+			(uuid "799b08cc-d1be-4f07-becb-818ac8255623")
 		)
 		(pin "15"
-			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e555")
+			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e556")
 		)
 		(pin "2"
-			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c97")
+			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c98")
 		)
 		(pin "1"
-			(uuid "f8952ee6-c2d7-4319-b3e3-557cd2882507")
+			(uuid "f8952ee6-c2d7-4319-b3e3-557cd2882508")
 		)
 		(instances
 			(project "cortex"
@@ -8653,6 +8976,91 @@
 			(project "cortex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 119.38 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "32a0adc2-73dc-4af8-b1cb-462de44b4f63")
+		(property "Reference" "J11"
+			(at 121.92 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x03"
+			(at 121.92 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal"
+			(at 119.38 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 119.38 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f109987-e7fd-48a5-9e16-4c58b9aac007")
+		)
+		(pin "2"
+			(uuid "de37140b-7c04-487b-a4ad-411a2e5dada5")
+		)
+		(pin "3"
+			(uuid "2712923f-6928-465c-aa5b-9529002ea0c0")
+		)
+		(instances
+			(project "cortex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -9548,52 +9956,52 @@
 			)
 		)
 		(pin "16"
-			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc5")
+			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc6")
 		)
 		(pin "3"
-			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf0")
+			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf1")
 		)
 		(pin "4"
-			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab6")
+			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab7")
 		)
 		(pin "13"
-			(uuid "bf0fc5b0-2344-456d-a658-521cad5e11ff")
+			(uuid "bf0fc5b0-2344-456d-a658-521cad5e1200")
 		)
 		(pin "14"
-			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2191")
+			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2192")
 		)
 		(pin "1"
-			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02faa")
+			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02fab")
 		)
 		(pin "2"
-			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b652")
+			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b653")
 		)
 		(pin "15"
-			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437ed")
+			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437ee")
 		)
 		(pin "11"
-			(uuid "e6817200-a508-4831-a403-fe9b03933985")
+			(uuid "e6817200-a508-4831-a403-fe9b03933986")
 		)
 		(pin "8"
-			(uuid "d6b61901-0797-4f52-9e07-b594d708314f")
+			(uuid "d6b61901-0797-4f52-9e07-b594d7083150")
 		)
 		(pin "12"
-			(uuid "dcee1ce2-559e-4115-8612-13173c5874b0")
+			(uuid "dcee1ce2-559e-4115-8612-13173c5874b1")
 		)
 		(pin "10"
-			(uuid "55816efe-c87f-4809-afd2-e034cba6df2a")
+			(uuid "55816efe-c87f-4809-afd2-e034cba6df2b")
 		)
 		(pin "5"
-			(uuid "699ab253-8bac-42f4-8f57-4dc4359e1518")
+			(uuid "699ab253-8bac-42f4-8f57-4dc4359e1519")
 		)
 		(pin "6"
-			(uuid "2f36d102-0044-47fc-a015-0cc9f318d337")
+			(uuid "2f36d102-0044-47fc-a015-0cc9f318d338")
 		)
 		(pin "9"
-			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4da9")
+			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4daa")
 		)
 		(pin "7"
-			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad88")
+			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad89")
 		)
 		(instances
 			(project "cortex"
@@ -9985,52 +10393,52 @@
 			)
 		)
 		(pin "2"
-			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab2")
+			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab3")
 		)
 		(pin "15"
-			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b01957")
+			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b01958")
 		)
 		(pin "16"
-			(uuid "6d899c44-df40-4746-af71-543e9fd2ba89")
+			(uuid "6d899c44-df40-4746-af71-543e9fd2ba8a")
 		)
 		(pin "3"
-			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291bb")
+			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291bc")
 		)
 		(pin "4"
-			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c5")
+			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c6")
 		)
 		(pin "13"
-			(uuid "04fae032-56c2-4308-8dce-96cc47f49ceb")
+			(uuid "04fae032-56c2-4308-8dce-96cc47f49cec")
 		)
 		(pin "14"
-			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135c")
+			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135d")
 		)
 		(pin "5"
-			(uuid "b2c9b084-b18a-44b3-b66b-80646b43440f")
+			(uuid "b2c9b084-b18a-44b3-b66b-80646b434410")
 		)
 		(pin "6"
-			(uuid "8ad05693-d539-4d00-9159-e455ee49920f")
+			(uuid "8ad05693-d539-4d00-9159-e455ee499210")
 		)
 		(pin "11"
-			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02ac")
+			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02ad")
 		)
 		(pin "12"
-			(uuid "99ea1f06-d94b-471c-8490-65885256f00b")
+			(uuid "99ea1f06-d94b-471c-8490-65885256f00c")
 		)
 		(pin "7"
-			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c5f")
+			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c60")
 		)
 		(pin "8"
-			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbf7")
+			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbf8")
 		)
 		(pin "9"
-			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ab")
+			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ac")
 		)
 		(pin "10"
-			(uuid "9a8e8084-f263-4d69-8db8-e62109158bdd")
+			(uuid "9a8e8084-f263-4d69-8db8-e62109158bde")
 		)
 		(pin "1"
-			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be09")
+			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be0a")
 		)
 		(instances
 			(project "cortex"
@@ -10188,52 +10596,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4b")
+			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4c")
 		)
 		(pin "1"
-			(uuid "2d8d416c-2604-466d-be88-74ae822218d0")
+			(uuid "2d8d416c-2604-466d-be88-74ae822218d1")
 		)
 		(pin "2"
-			(uuid "3885d79e-8329-454a-8e63-b631fd43d628")
+			(uuid "3885d79e-8329-454a-8e63-b631fd43d629")
 		)
 		(pin "15"
-			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a38")
+			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a39")
 		)
 		(pin "16"
-			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d696")
+			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d697")
 		)
 		(pin "3"
-			(uuid "878357de-15a6-45fa-960c-42bb8188edbe")
+			(uuid "878357de-15a6-45fa-960c-42bb8188edbf")
 		)
 		(pin "4"
-			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250c9")
+			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250ca")
 		)
 		(pin "13"
-			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d359")
+			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d35a")
 		)
 		(pin "14"
-			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080ba")
+			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080bb")
 		)
 		(pin "6"
-			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94a")
+			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94b")
 		)
 		(pin "11"
-			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd13d")
+			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd13e")
 		)
 		(pin "12"
-			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d75")
+			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d76")
 		)
 		(pin "7"
-			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa39")
+			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa3a")
 		)
 		(pin "8"
-			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b010")
+			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b011")
 		)
 		(pin "9"
-			(uuid "b91cb670-1592-4a0f-9161-35f7f2493938")
+			(uuid "b91cb670-1592-4a0f-9161-35f7f2493939")
 		)
 		(pin "10"
-			(uuid "7623229e-9c51-4f05-aa84-6cb6bf41402e")
+			(uuid "7623229e-9c51-4f05-aa84-6cb6bf41402f")
 		)
 		(instances
 			(project "cortex"
@@ -10391,52 +10799,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4b")
+			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4d")
 		)
 		(pin "1"
-			(uuid "2d8d416c-2604-466d-be88-74ae822218d0")
+			(uuid "2d8d416c-2604-466d-be88-74ae822218d2")
 		)
 		(pin "2"
-			(uuid "3885d79e-8329-454a-8e63-b631fd43d628")
+			(uuid "3885d79e-8329-454a-8e63-b631fd43d62a")
 		)
 		(pin "15"
-			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a38")
+			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a3a")
 		)
 		(pin "16"
-			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d696")
+			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d698")
 		)
 		(pin "3"
-			(uuid "878357de-15a6-45fa-960c-42bb8188edbe")
+			(uuid "878357de-15a6-45fa-960c-42bb8188edc0")
 		)
 		(pin "4"
-			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250c9")
+			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250cb")
 		)
 		(pin "13"
-			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d359")
+			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d35b")
 		)
 		(pin "14"
-			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080ba")
+			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080bc")
 		)
 		(pin "6"
-			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94a")
+			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94c")
 		)
 		(pin "11"
-			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd13d")
+			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd13f")
 		)
 		(pin "12"
-			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d75")
+			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d77")
 		)
 		(pin "7"
-			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa39")
+			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa3b")
 		)
 		(pin "8"
-			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b010")
+			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b012")
 		)
 		(pin "9"
-			(uuid "b91cb670-1592-4a0f-9161-35f7f2493938")
+			(uuid "b91cb670-1592-4a0f-9161-35f7f249393a")
 		)
 		(pin "10"
-			(uuid "7623229e-9c51-4f05-aa84-6cb6bf41402e")
+			(uuid "7623229e-9c51-4f05-aa84-6cb6bf414030")
 		)
 		(instances
 			(project "cortex"
@@ -10750,52 +11158,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4b")
+			(uuid "b5462ac8-7e49-4659-9768-2f1690eeef4e")
 		)
 		(pin "1"
-			(uuid "2d8d416c-2604-466d-be88-74ae822218d0")
+			(uuid "2d8d416c-2604-466d-be88-74ae822218d3")
 		)
 		(pin "2"
-			(uuid "3885d79e-8329-454a-8e63-b631fd43d628")
+			(uuid "3885d79e-8329-454a-8e63-b631fd43d62b")
 		)
 		(pin "15"
-			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a38")
+			(uuid "a6ce2359-d40f-4dfb-bd82-59af52c77a3b")
 		)
 		(pin "16"
-			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d696")
+			(uuid "36ddf263-00a0-4e6c-af7a-8669df72d699")
 		)
 		(pin "3"
-			(uuid "878357de-15a6-45fa-960c-42bb8188edbe")
+			(uuid "878357de-15a6-45fa-960c-42bb8188edc1")
 		)
 		(pin "4"
-			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250c9")
+			(uuid "cb510734-27b6-4fef-9bb2-3e1a106250cc")
 		)
 		(pin "13"
-			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d359")
+			(uuid "2b5bcfeb-9f4e-417b-8964-6e6b3229d35c")
 		)
 		(pin "14"
-			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080ba")
+			(uuid "800b1ce9-3797-4624-9ef9-b032c0c080bd")
 		)
 		(pin "6"
-			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94a")
+			(uuid "cd014289-3b89-4847-a6dd-b1033c31d94d")
 		)
 		(pin "11"
-			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd13d")
+			(uuid "1d2adb85-051f-4044-bea0-fa9f3c6bd140")
 		)
 		(pin "12"
-			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d75")
+			(uuid "7eccd363-78ec-4dfe-8c6d-c26e59289d78")
 		)
 		(pin "7"
-			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa39")
+			(uuid "3b6f25cc-6555-4abf-a413-d0872013aa3c")
 		)
 		(pin "8"
-			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b010")
+			(uuid "3fa521f4-29d4-4bc8-b9d8-6acb0c08b013")
 		)
 		(pin "9"
-			(uuid "b91cb670-1592-4a0f-9161-35f7f2493938")
+			(uuid "b91cb670-1592-4a0f-9161-35f7f249393b")
 		)
 		(pin "10"
-			(uuid "7623229e-9c51-4f05-aa84-6cb6bf41402e")
+			(uuid "7623229e-9c51-4f05-aa84-6cb6bf414031")
 		)
 		(instances
 			(project "cortex"
@@ -10875,52 +11283,52 @@
 			)
 		)
 		(pin "2"
-			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab2")
+			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab4")
 		)
 		(pin "15"
-			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b01957")
+			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b01959")
 		)
 		(pin "16"
-			(uuid "6d899c44-df40-4746-af71-543e9fd2ba89")
+			(uuid "6d899c44-df40-4746-af71-543e9fd2ba8b")
 		)
 		(pin "3"
-			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291bb")
+			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291bd")
 		)
 		(pin "4"
-			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c5")
+			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c7")
 		)
 		(pin "13"
-			(uuid "04fae032-56c2-4308-8dce-96cc47f49ceb")
+			(uuid "04fae032-56c2-4308-8dce-96cc47f49ced")
 		)
 		(pin "14"
-			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135c")
+			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135e")
 		)
 		(pin "5"
-			(uuid "b2c9b084-b18a-44b3-b66b-80646b43440f")
+			(uuid "b2c9b084-b18a-44b3-b66b-80646b434411")
 		)
 		(pin "6"
-			(uuid "8ad05693-d539-4d00-9159-e455ee49920f")
+			(uuid "8ad05693-d539-4d00-9159-e455ee499211")
 		)
 		(pin "11"
-			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02ac")
+			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02ae")
 		)
 		(pin "12"
-			(uuid "99ea1f06-d94b-471c-8490-65885256f00b")
+			(uuid "99ea1f06-d94b-471c-8490-65885256f00d")
 		)
 		(pin "7"
-			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c5f")
+			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c61")
 		)
 		(pin "8"
-			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbf7")
+			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbf9")
 		)
 		(pin "9"
-			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ab")
+			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ad")
 		)
 		(pin "10"
-			(uuid "9a8e8084-f263-4d69-8db8-e62109158bdd")
+			(uuid "9a8e8084-f263-4d69-8db8-e62109158bdf")
 		)
 		(pin "1"
-			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be09")
+			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be0b")
 		)
 		(instances
 			(project "cortex"
@@ -11269,6 +11677,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 96.52 156.21 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ba96bba-9a72-4414-8c01-e0cc146c7b6d")
+		(property "Reference" "#PWR049"
+			(at 96.52 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 96.52 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 96.52 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b385516-60dc-4f4d-b95e-aad2b2cddc02")
+		)
+		(instances
+			(project "cortex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 127 86.36 0)
 		(unit 1)
@@ -11493,52 +11979,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "6a347867-52f3-415b-8dab-b620e69c6ffd")
+			(uuid "6a347867-52f3-415b-8dab-b620e69c6fff")
 		)
 		(pin "6"
-			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f78")
+			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f7a")
 		)
 		(pin "11"
-			(uuid "da71499a-381d-444e-a6fa-906e74d55ed1")
+			(uuid "da71499a-381d-444e-a6fa-906e74d55ed3")
 		)
 		(pin "12"
-			(uuid "3718e045-c631-490c-93f8-5101b03ae540")
+			(uuid "3718e045-c631-490c-93f8-5101b03ae542")
 		)
 		(pin "10"
-			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e5f")
+			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e61")
 		)
 		(pin "9"
-			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda313")
+			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda315")
 		)
 		(pin "8"
-			(uuid "c2418b7b-0d15-4993-9689-297751dd36a6")
+			(uuid "c2418b7b-0d15-4993-9689-297751dd36a8")
 		)
 		(pin "7"
-			(uuid "d33d690d-367d-4b9c-b892-213ff377700b")
+			(uuid "d33d690d-367d-4b9c-b892-213ff377700d")
 		)
 		(pin "14"
-			(uuid "b52e89aa-e662-44e4-a777-ac6728826538")
+			(uuid "b52e89aa-e662-44e4-a777-ac672882653a")
 		)
 		(pin "13"
-			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e20")
+			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e22")
 		)
 		(pin "4"
-			(uuid "8f789c03-ca08-41e2-bc3c-11695fc46748")
+			(uuid "8f789c03-ca08-41e2-bc3c-11695fc4674a")
 		)
 		(pin "3"
-			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b84")
+			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b86")
 		)
 		(pin "16"
-			(uuid "799b08cc-d1be-4f07-becb-818ac8255622")
+			(uuid "799b08cc-d1be-4f07-becb-818ac8255624")
 		)
 		(pin "15"
-			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e555")
+			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e557")
 		)
 		(pin "2"
-			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c97")
+			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c99")
 		)
 		(pin "1"
-			(uuid "f8952ee6-c2d7-4319-b3e3-557cd2882507")
+			(uuid "f8952ee6-c2d7-4319-b3e3-557cd2882509")
 		)
 		(instances
 			(project "cortex"
@@ -11807,6 +12293,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 101.6 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b65b6ad9-e92d-49b1-870b-619e9ab9c4c2")
+		(property "Reference" "J12"
+			(at 104.14 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x03"
+			(at 104.14 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-3P_1x03_P2.54mm_Horizontal"
+			(at 101.6 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 101.6 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37530561-7d9f-4aad-a7f9-ae2e5352799b")
+		)
+		(pin "3"
+			(uuid "3a45e09e-6f58-4564-b845-e4d9b4e6b35f")
+		)
+		(pin "2"
+			(uuid "9cf7ff34-6f75-4e86-9bfe-5a02c48a3329")
+		)
+		(instances
+			(project "cortex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Isolator:PC847")
 		(at 134.62 83.82 0)
 		(unit 2)
@@ -11875,52 +12446,52 @@
 			)
 		)
 		(pin "16"
-			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc5")
+			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc7")
 		)
 		(pin "3"
-			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf0")
+			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf2")
 		)
 		(pin "4"
-			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab6")
+			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab8")
 		)
 		(pin "13"
-			(uuid "bf0fc5b0-2344-456d-a658-521cad5e11ff")
+			(uuid "bf0fc5b0-2344-456d-a658-521cad5e1201")
 		)
 		(pin "14"
-			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2191")
+			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2193")
 		)
 		(pin "1"
-			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02faa")
+			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02fac")
 		)
 		(pin "2"
-			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b652")
+			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b654")
 		)
 		(pin "15"
-			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437ed")
+			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437ef")
 		)
 		(pin "11"
-			(uuid "e6817200-a508-4831-a403-fe9b03933985")
+			(uuid "e6817200-a508-4831-a403-fe9b03933987")
 		)
 		(pin "8"
-			(uuid "d6b61901-0797-4f52-9e07-b594d708314f")
+			(uuid "d6b61901-0797-4f52-9e07-b594d7083151")
 		)
 		(pin "12"
-			(uuid "dcee1ce2-559e-4115-8612-13173c5874b0")
+			(uuid "dcee1ce2-559e-4115-8612-13173c5874b2")
 		)
 		(pin "10"
-			(uuid "55816efe-c87f-4809-afd2-e034cba6df2a")
+			(uuid "55816efe-c87f-4809-afd2-e034cba6df2c")
 		)
 		(pin "5"
-			(uuid "699ab253-8bac-42f4-8f57-4dc4359e1518")
+			(uuid "699ab253-8bac-42f4-8f57-4dc4359e151a")
 		)
 		(pin "6"
-			(uuid "2f36d102-0044-47fc-a015-0cc9f318d337")
+			(uuid "2f36d102-0044-47fc-a015-0cc9f318d339")
 		)
 		(pin "9"
-			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4da9")
+			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4dab")
 		)
 		(pin "7"
-			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad88")
+			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad8a")
 		)
 		(instances
 			(project "cortex"
@@ -12078,52 +12649,52 @@
 			)
 		)
 		(pin "5"
-			(uuid "6a347867-52f3-415b-8dab-b620e69c6ffd")
+			(uuid "6a347867-52f3-415b-8dab-b620e69c7000")
 		)
 		(pin "6"
-			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f78")
+			(uuid "5ebb55d0-539d-4086-966e-ddc2d1398f7b")
 		)
 		(pin "11"
-			(uuid "da71499a-381d-444e-a6fa-906e74d55ed1")
+			(uuid "da71499a-381d-444e-a6fa-906e74d55ed4")
 		)
 		(pin "12"
-			(uuid "3718e045-c631-490c-93f8-5101b03ae540")
+			(uuid "3718e045-c631-490c-93f8-5101b03ae543")
 		)
 		(pin "10"
-			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e5f")
+			(uuid "bacf5918-76e3-48e4-877d-47c4cb5c7e62")
 		)
 		(pin "9"
-			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda313")
+			(uuid "57860ab9-233d-4c3d-9f46-15bb14bda316")
 		)
 		(pin "8"
-			(uuid "c2418b7b-0d15-4993-9689-297751dd36a6")
+			(uuid "c2418b7b-0d15-4993-9689-297751dd36a9")
 		)
 		(pin "7"
-			(uuid "d33d690d-367d-4b9c-b892-213ff377700b")
+			(uuid "d33d690d-367d-4b9c-b892-213ff377700e")
 		)
 		(pin "14"
-			(uuid "b52e89aa-e662-44e4-a777-ac6728826538")
+			(uuid "b52e89aa-e662-44e4-a777-ac672882653b")
 		)
 		(pin "13"
-			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e20")
+			(uuid "c5bd67a1-d5d6-4b9c-ad07-f11b8c9d5e23")
 		)
 		(pin "4"
-			(uuid "8f789c03-ca08-41e2-bc3c-11695fc46748")
+			(uuid "8f789c03-ca08-41e2-bc3c-11695fc4674b")
 		)
 		(pin "3"
-			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b84")
+			(uuid "dfc25676-850b-46bf-90d3-0de042cc3b87")
 		)
 		(pin "16"
-			(uuid "799b08cc-d1be-4f07-becb-818ac8255622")
+			(uuid "799b08cc-d1be-4f07-becb-818ac8255625")
 		)
 		(pin "15"
-			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e555")
+			(uuid "9a46d7ff-1f20-400b-bf5c-928d7787e558")
 		)
 		(pin "2"
-			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c97")
+			(uuid "8e76b6d5-a2ef-458a-9708-521ac0072c9a")
 		)
 		(pin "1"
-			(uuid "f8952ee6-c2d7-4319-b3e3-557cd2882507")
+			(uuid "f8952ee6-c2d7-4319-b3e3-557cd288250a")
 		)
 		(instances
 			(project "cortex"
@@ -12359,52 +12930,52 @@
 			)
 		)
 		(pin "16"
-			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc5")
+			(uuid "9a97b741-1c87-4b92-859f-f3f1bcd16bc8")
 		)
 		(pin "3"
-			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf0")
+			(uuid "4186f4e4-25e6-4024-baf4-f400f604ddf3")
 		)
 		(pin "4"
-			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab6")
+			(uuid "4cf12218-3215-40ec-817d-bf0350d8eab9")
 		)
 		(pin "13"
-			(uuid "bf0fc5b0-2344-456d-a658-521cad5e11ff")
+			(uuid "bf0fc5b0-2344-456d-a658-521cad5e1202")
 		)
 		(pin "14"
-			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2191")
+			(uuid "0393accd-381b-4abb-9e19-c1c0e56c2194")
 		)
 		(pin "1"
-			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02faa")
+			(uuid "f047bf60-49aa-4c59-9a26-ffcd55f02fad")
 		)
 		(pin "2"
-			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b652")
+			(uuid "d18b5c0d-06c0-4548-a1fa-08951695b655")
 		)
 		(pin "15"
-			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437ed")
+			(uuid "bd515955-b1c2-4f0a-a4bb-a27a746437f0")
 		)
 		(pin "11"
-			(uuid "e6817200-a508-4831-a403-fe9b03933985")
+			(uuid "e6817200-a508-4831-a403-fe9b03933988")
 		)
 		(pin "8"
-			(uuid "d6b61901-0797-4f52-9e07-b594d708314f")
+			(uuid "d6b61901-0797-4f52-9e07-b594d7083152")
 		)
 		(pin "12"
-			(uuid "dcee1ce2-559e-4115-8612-13173c5874b0")
+			(uuid "dcee1ce2-559e-4115-8612-13173c5874b3")
 		)
 		(pin "10"
-			(uuid "55816efe-c87f-4809-afd2-e034cba6df2a")
+			(uuid "55816efe-c87f-4809-afd2-e034cba6df2d")
 		)
 		(pin "5"
-			(uuid "699ab253-8bac-42f4-8f57-4dc4359e1518")
+			(uuid "699ab253-8bac-42f4-8f57-4dc4359e151b")
 		)
 		(pin "6"
-			(uuid "2f36d102-0044-47fc-a015-0cc9f318d337")
+			(uuid "2f36d102-0044-47fc-a015-0cc9f318d33a")
 		)
 		(pin "9"
-			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4da9")
+			(uuid "a0c279fa-a5d5-4af5-b868-05a2ec1b4dac")
 		)
 		(pin "7"
-			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad88")
+			(uuid "00be0df9-da2f-402b-ad10-df5d75c2ad8b")
 		)
 		(instances
 			(project "cortex"
@@ -12484,52 +13055,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf284")
+			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf285")
 		)
 		(pin "3"
-			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d4e")
+			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d4f")
 		)
 		(pin "13"
-			(uuid "c57bf22e-9d21-4d67-b278-e041374599cb")
+			(uuid "c57bf22e-9d21-4d67-b278-e041374599cc")
 		)
 		(pin "14"
-			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a18")
+			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a19")
 		)
 		(pin "10"
-			(uuid "5577694c-763f-4adf-97a3-91410985f085")
+			(uuid "5577694c-763f-4adf-97a3-91410985f086")
 		)
 		(pin "9"
-			(uuid "3cada827-92f9-4073-9921-eba70fbae60b")
+			(uuid "3cada827-92f9-4073-9921-eba70fbae60c")
 		)
 		(pin "8"
-			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f2")
+			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f3")
 		)
 		(pin "7"
-			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887803")
+			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887804")
 		)
 		(pin "12"
-			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9da")
+			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9db")
 		)
 		(pin "11"
-			(uuid "f36ea1f0-0705-4932-b13d-16e32f330558")
+			(uuid "f36ea1f0-0705-4932-b13d-16e32f330559")
 		)
 		(pin "6"
-			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487a")
+			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487b")
 		)
 		(pin "5"
-			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da25")
+			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da26")
 		)
 		(pin "16"
-			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919c")
+			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919d")
 		)
 		(pin "15"
-			(uuid "b2042239-ce59-4ed0-b77f-7f42df036e9f")
+			(uuid "b2042239-ce59-4ed0-b77f-7f42df036ea0")
 		)
 		(pin "2"
-			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b80")
+			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b81")
 		)
 		(pin "1"
-			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f99")
+			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f9a")
 		)
 		(instances
 			(project "cortex"
@@ -12613,6 +13184,84 @@
 			(project "cortex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d7d1f702-893a-4f13-aaee-118fe902e86d")
+		(property "Reference" "#PWR048"
+			(at 114.3 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf3a50df-625d-4371-9c6d-a15039153f11")
+		)
+		(instances
+			(project "cortex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -13233,52 +13882,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf284")
+			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf286")
 		)
 		(pin "3"
-			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d4e")
+			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d50")
 		)
 		(pin "13"
-			(uuid "c57bf22e-9d21-4d67-b278-e041374599cb")
+			(uuid "c57bf22e-9d21-4d67-b278-e041374599cd")
 		)
 		(pin "14"
-			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a18")
+			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a1a")
 		)
 		(pin "10"
-			(uuid "5577694c-763f-4adf-97a3-91410985f085")
+			(uuid "5577694c-763f-4adf-97a3-91410985f087")
 		)
 		(pin "9"
-			(uuid "3cada827-92f9-4073-9921-eba70fbae60b")
+			(uuid "3cada827-92f9-4073-9921-eba70fbae60d")
 		)
 		(pin "8"
-			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f2")
+			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f4")
 		)
 		(pin "7"
-			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887803")
+			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887805")
 		)
 		(pin "12"
-			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9da")
+			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9dc")
 		)
 		(pin "11"
-			(uuid "f36ea1f0-0705-4932-b13d-16e32f330558")
+			(uuid "f36ea1f0-0705-4932-b13d-16e32f33055a")
 		)
 		(pin "6"
-			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487a")
+			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487c")
 		)
 		(pin "5"
-			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da25")
+			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da27")
 		)
 		(pin "16"
-			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919c")
+			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919e")
 		)
 		(pin "15"
-			(uuid "b2042239-ce59-4ed0-b77f-7f42df036e9f")
+			(uuid "b2042239-ce59-4ed0-b77f-7f42df036ea1")
 		)
 		(pin "2"
-			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b80")
+			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b82")
 		)
 		(pin "1"
-			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f99")
+			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f9b")
 		)
 		(instances
 			(project "cortex"
@@ -13358,52 +14007,52 @@
 			)
 		)
 		(pin "4"
-			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf284")
+			(uuid "bed724f4-f485-416b-bf80-2c4c2edaf287")
 		)
 		(pin "3"
-			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d4e")
+			(uuid "b3c74201-6aec-47ff-8fa6-e87f8f876d51")
 		)
 		(pin "13"
-			(uuid "c57bf22e-9d21-4d67-b278-e041374599cb")
+			(uuid "c57bf22e-9d21-4d67-b278-e041374599ce")
 		)
 		(pin "14"
-			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a18")
+			(uuid "d3f82371-09a9-464a-893f-2a6b7fda2a1b")
 		)
 		(pin "10"
-			(uuid "5577694c-763f-4adf-97a3-91410985f085")
+			(uuid "5577694c-763f-4adf-97a3-91410985f088")
 		)
 		(pin "9"
-			(uuid "3cada827-92f9-4073-9921-eba70fbae60b")
+			(uuid "3cada827-92f9-4073-9921-eba70fbae60e")
 		)
 		(pin "8"
-			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f2")
+			(uuid "3e0f4756-f920-4ab7-aa40-f0fe4a00e9f5")
 		)
 		(pin "7"
-			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887803")
+			(uuid "a3d0fbbe-cf88-4a32-a822-4d5d54887806")
 		)
 		(pin "12"
-			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9da")
+			(uuid "b1e62478-a097-4962-afbd-43b16fd4e9dd")
 		)
 		(pin "11"
-			(uuid "f36ea1f0-0705-4932-b13d-16e32f330558")
+			(uuid "f36ea1f0-0705-4932-b13d-16e32f33055b")
 		)
 		(pin "6"
-			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487a")
+			(uuid "81cbdc81-f0a1-4a0b-ab2c-9fa8632e487d")
 		)
 		(pin "5"
-			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da25")
+			(uuid "37fbe136-5d90-4dab-aa12-f55a59e8da28")
 		)
 		(pin "16"
-			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919c")
+			(uuid "1c0b5bc2-6380-4072-aa88-05a30fd3919f")
 		)
 		(pin "15"
-			(uuid "b2042239-ce59-4ed0-b77f-7f42df036e9f")
+			(uuid "b2042239-ce59-4ed0-b77f-7f42df036ea2")
 		)
 		(pin "2"
-			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b80")
+			(uuid "876b2a01-af5f-4784-b719-7ceb4abb7b83")
 		)
 		(pin "1"
-			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f99")
+			(uuid "ab53bb2c-6440-4982-a7af-cf4e10bb7f9c")
 		)
 		(instances
 			(project "cortex"
@@ -13561,52 +14210,52 @@
 			)
 		)
 		(pin "2"
-			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab2")
+			(uuid "471ced21-7e4c-4bf4-ad08-3e6593736ab5")
 		)
 		(pin "15"
-			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b01957")
+			(uuid "73fae1ee-d287-4239-9dd9-2bc2a3b0195a")
 		)
 		(pin "16"
-			(uuid "6d899c44-df40-4746-af71-543e9fd2ba89")
+			(uuid "6d899c44-df40-4746-af71-543e9fd2ba8c")
 		)
 		(pin "3"
-			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291bb")
+			(uuid "dde2efa4-adb7-44d8-9aea-b06585f291be")
 		)
 		(pin "4"
-			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c5")
+			(uuid "e031aae6-5f07-4325-baf9-a4bb3a9f31c8")
 		)
 		(pin "13"
-			(uuid "04fae032-56c2-4308-8dce-96cc47f49ceb")
+			(uuid "04fae032-56c2-4308-8dce-96cc47f49cee")
 		)
 		(pin "14"
-			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135c")
+			(uuid "e60b20d3-4dd4-4be5-be7f-32999969135f")
 		)
 		(pin "5"
-			(uuid "b2c9b084-b18a-44b3-b66b-80646b43440f")
+			(uuid "b2c9b084-b18a-44b3-b66b-80646b434412")
 		)
 		(pin "6"
-			(uuid "8ad05693-d539-4d00-9159-e455ee49920f")
+			(uuid "8ad05693-d539-4d00-9159-e455ee499212")
 		)
 		(pin "11"
-			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02ac")
+			(uuid "1fb2d7b5-a21f-47c3-8f82-e49653ba02af")
 		)
 		(pin "12"
-			(uuid "99ea1f06-d94b-471c-8490-65885256f00b")
+			(uuid "99ea1f06-d94b-471c-8490-65885256f00e")
 		)
 		(pin "7"
-			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c5f")
+			(uuid "a9b161a4-d441-4adb-b6b9-8883af967c62")
 		)
 		(pin "8"
-			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbf7")
+			(uuid "7db3167e-43b9-470d-9c60-c51a4498fbfa")
 		)
 		(pin "9"
-			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ab")
+			(uuid "51b0fb9b-0269-4456-8cc1-e60f274bc3ae")
 		)
 		(pin "10"
-			(uuid "9a8e8084-f263-4d69-8db8-e62109158bdd")
+			(uuid "9a8e8084-f263-4d69-8db8-e62109158be0")
 		)
 		(pin "1"
-			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be09")
+			(uuid "c464c4ca-a73a-40c5-be79-1bee3647be0c")
 		)
 		(instances
 			(project "cortex"
