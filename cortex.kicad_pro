@@ -679,13 +679,13 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "J8-10,#PWR8-47,U1-5",
+    "used_designators": "#PWR48-49,J11-12",
     "variants": []
   },
   "sheets": [
     [
       "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55",
-      "Root"
+      "cortex"
     ]
   ],
   "text_variables": {},
