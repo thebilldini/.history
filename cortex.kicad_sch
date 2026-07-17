@@ -3811,6 +3811,12 @@
 		(uuid "127679a9-3981-4934-815e-896a4e3ff56e")
 	)
 	(junction
+		(at 27.94 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "252ae5d7-6a36-4907-8a4b-74931fea670b")
+	)
+	(junction
 		(at 170.18 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5216,7 +5222,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 49.53) (xy 26.67 49.53)
+			(xy 34.29 49.53) (xy 27.94 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5923,6 +5929,16 @@
 			(type default)
 		)
 		(uuid "f229624e-e821-45b0-9631-87dee53c8ac1")
+	)
+	(wire
+		(pts
+			(xy 27.94 49.53) (xy 26.67 49.53)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(uuid "f351d5e4-b30e-40fd-ae38-2a0979707960")
 	)
 	(wire
 		(pts
@@ -9004,7 +9020,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x03"
+		(property "Value" "GROUND"
 			(at 121.92 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12315,7 +12331,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x03"
+		(property "Value" "5 VOLTS"
 			(at 104.14 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13730,6 +13746,84 @@
 			(project "cortex"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 27.94 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea9a43b3-331c-4079-b96b-8bb121c87cac")
+		(property "Reference" "#PWR050"
+			(at 27.94 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 27.94 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 27.94 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "858e979d-46eb-4c9e-a337-0f2770417ca0")
+		)
+		(instances
+			(project "cortex"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
